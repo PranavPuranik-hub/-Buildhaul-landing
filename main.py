@@ -31,6 +31,6 @@ class Information(BaseModel):
     suggestion:str
 
 class YourA(str,Enum):
-    is
+    
     
 
